@@ -1,0 +1,159 @@
+html{
+    font-size: 10px;
+}
+
+body{
+    font-size: 1.6rem;
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: brown;
+    overflow: hidden;
+}
+
+.container{
+    width: 100%;
+    height: 100%;
+    position: absolute;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background-color: brown;
+}
+
+.container__main{
+    position: relative;
+    width: 40rem;
+    height: 60rem;
+    padding: 1rem;
+    overflow: hidden;
+    border-radius: 5rem;
+    background-color: #ECECEC;
+}
+
+.main__nav{
+    width: 100%;
+    position: absolute;
+    bottom: 0;
+    right: 0;
+    background-color: #3e3e3e;
+    color: white;
+}
+
+.nav__list{
+    display: flex;
+    justify-content: space-between;
+    list-style: none;
+    gap: 1rem;
+}
+ 
+.nav__item{
+    width: 20%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    border-radius: 1rem;
+    padding: 1rem 0;
+    transition: all 300ms linear;
+}
+
+.nav__item:hover,
+.nav__item-active{
+    background-color: burlywood;
+}
+
+.nav__icon{
+    font-size: 2rem;
+}
+
+.nav__title{
+    font-size: 1.5rem;
+    font-weight: 500;
+    line-height: 1;
+    margin-top: 1rem;
+}
+
+.main__page{
+    width: 100%;
+    height: 100%;
+    position: absolute;
+    left: 0;
+    right: 0;
+    transform: scale(0);
+    transition: all 200ms linear;
+}
+
+.main__page-active{
+    transform: scale(1);
+}
+
+.page__title{
+    font-size: 3rem;
+}
+
+.page__content{
+    margin-top: 2rem;
+    background-color: royalblue;
+    padding: 2rem;
+    border-radius: 1rem;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+}
+
+.content__title{
+    font-size: 2rem;
+    font-weight: 600;
+    margin-bottom: 1rem;
+}
+
+.content__btn{
+    background-color: rgb(79, 111, 209);
+    padding: 1rem;
+    border-radius: 1rem;
+    font-weight: 600;
+    font-size: 1.4rem;
+    text-decoration: none;
+    color: #3e3e3e;
+}
+
+.page__content-social{
+    background-color: transparent;
+    width: 100%;
+    display: flex;
+    flex-direction: row;
+    gap: 2rem;
+    flex-wrap: wrap;
+    margin-top: 2rem;
+}
+
+.content__social{
+    width: calc(20% - 2rem);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 2rem;
+    background-color: white;
+    border-radius: 1rem;
+    box-shadow: 0px 0 10px gray;
+}
+
+.content__social:hover{
+    color: black;
+}
+
+.content__social-courses{
+    font-size: 1.8rem;
+    color: #444;
+
+}
+
+.page__web{
+    width: 100%;
+    height: 70%;
+    margin-top: 2rem;
+
+}

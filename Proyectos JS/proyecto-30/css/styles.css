@@ -1,0 +1,86 @@
+html{
+    font-size: 10px;
+    height: 100%;
+}
+
+body{
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 1.6rem;
+    height: 100%;
+    overflow: hidden;
+}
+
+.container{
+    height: 100%;
+
+    width: 100%;
+    background-color: bisque;
+}
+
+.container__main{
+    min-height: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.main__container{
+    width: 70%;
+}
+
+.main__title{
+    text-align: center;
+    margin-bottom: 5rem;
+    font-weight: 900;
+    font-size: 5rem;
+    color: black;
+}
+
+.main__social{
+    background-color: rgb(66, 16, 112);
+    border-radius: 1rem;
+    padding: 4rem 8rem;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    list-style: none;
+}
+
+.social__item{
+    width: 25%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    color: white;
+}
+
+.social__item > .fa-brands{
+    font-size: 3.5rem;
+    font-weight: 600;
+}
+
+.social__item > .fa-youtube{
+    color: red;
+}
+.social__item > .fa-twitter{
+    color: rgb(63, 105, 221);
+}
+.social__item > .fa-facebook{
+    color: rgb(0, 35, 130);
+    
+
+}
+
+.social__item>.fa-instagram { 
+    background: radial-gradient(circle at 30% 107%, #fdf497 0%, #fdf497 5%, #fd5949 
+    45%,#d6249f 60%,#285AEB 90%); 
+    -webkit-background-clip: text; 
+    -webkit-text-fill-color: transparent; 
+    } 
+
+.social__number{
+    font-size: 5rem;
+    font-weight: 600;
+    color: white;
+}

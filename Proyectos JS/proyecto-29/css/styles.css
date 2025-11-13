@@ -1,0 +1,118 @@
+html{
+    width: 100%;
+    height: 100%;
+    font-size: 10px;
+}
+
+body{
+    width: 100%;
+    height: 100%;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 1.6rem;
+    overflow: hidden;
+}
+
+.container{
+    background-color: antiquewhite;
+    width: 100%;
+    height: 100%;
+
+}
+
+.container__main{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 100%;
+    height: 100%;
+    justify-content: center;
+}
+
+.main__form{
+    width: 25%;
+
+
+    background-color: rgb(45, 9, 80);
+    border-radius: 2rem;
+    padding: 6rem 4rem;
+}
+
+.form__title{
+    color: white;
+    text-align: center;
+    margin-bottom: 7rem;
+}
+
+.form{
+    display: flex;
+    flex-direction: column;
+    gap: 4rem;
+}
+
+.form__control{
+    position: relative;
+    display: flex;
+    flex-direction: column;
+
+}
+
+.label__control{
+    position: absolute;
+    color: white;
+    font-size: 1.4rem;
+    font-weight: 600;
+    transition: all 300ms ease;
+    text-align: center;
+}
+
+.input__control{
+    border: none;
+    outline: none;
+    background-color: blueviolet;
+    border-radius: 1rem;
+    padding: 1rem;
+    color: white;
+    font-weight: 500;
+    font-size: 1.5rem;
+    transition: all 300ms ease;
+}
+
+.input__control:hover{
+    box-shadow: 0px 0px 8px white;
+}
+
+.input__btn{
+    padding: 1rem;
+    border: none;
+    outline: none;
+    background-color: blue;
+    color: white;
+    font-weight: 600;
+    border-radius: 1rem;
+    margin-top: 2rem;
+    cursor: pointer;
+    transition: all 300ms linear;
+}
+
+.input__btn:hover{
+    background-color: beige;
+    color: black;
+}
+
+.blur{
+    left: 1rem;
+    top: 50%;
+    transform: translateY(-50%);
+}
+
+.focus{
+    left: 0;
+    top: -2.5rem;
+    transform: translateY(0);
+}
+
+
+
+
+
+

@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <style>
+        body{
+            background-color: lightblue;
+        }
+
+        html{
+            font-size: 10px;
+        }
+
+        .container{
+            width: 75%;
+            border: 1px solid black;
+            margin: 0 auto;
+            
+        }
+
+        .title{
+            height: 3rem;
+            font-size: 2rem;
+            text-align: center;
+            color: white;
+            margin-bottom: 5rem;
+        }
+
+        .container__users{
+            background-color: white;
+            width: 100%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            
+        }
+
+        .container__user{
+            font-size: 2rem;
+            font-weight: bold;
+            margin: 1rem;
+        }
+
+        .ico{
+            color: blue;
+            font-size: 2rem;
+            margin: 1rem;
+        }
+
+        .form{
+            background-color: white;
+        }
+
+        .form__title{
+            font-size: 2.5rem;
+            display: flex;
+            justify-content: space-between;
+            padding: 1.5rem;
+        }
+
+        .barra{
+            display: flex;
+            justify-content: center;
+            margin-bottom: 1rem;
+        }
+
+        .form__range{
+            width: 80%;
+        }
+
+        .form__number{
+            color: blue;
+        }
+
+        .form__checkbox{
+            margin-bottom: 1rem;
+            font-size: 1.5rem;
+        }
+
+        .form__checkboxx{
+            margin-right: 1rem;
+            margin-bottom: 2rem;
+        }
+
+        .form__placeholder{
+            width: 80%;
+            height: 5rem;
+            background-color: black;
+        }
+
+        .form__placeholderr{
+            display: flex;
+            justify-content: center;
+            margin-bottom: 2rem;
+        }
+
+        .form__create{
+            width: 80%;
+            height: 5rem;
+            margin-bottom: 2rem;
+            background-color: blue;
+            color: white;
+
+        }
+
+        .form__createe{
+            display: flex;
+            justify-content: center;
+            margin-bottom: 2rem;
+        }
+
+        .form__create:hover{
+            background-color: lightseagreen;
+        }
+
+    </style>
+    <title>Proyecto 6</title>
+</head>
+<body>
+    <div class="container">
+
+        <main class="container__main">
+           
+          <h3 class="title">Nombre de usuario</h3>
+
+            <div class="container__users">
+                <p class="container__user">deiberjvc@gmail.com</p>
+                <i class="fa-solid fa-copy ico"></i>
+            </div>
+
+                <form action="" class="form">
+
+                    <div class="longitud__span">
+                        
+                        <h4 class="form__title">
+                        <span class="form__span">Longitud</span> 
+                        <span class="form__number">4</span> 
+                        </h4>
+
+                        
+                    </div>
+
+                    <div class="barra">
+                        <input type="range" class="form__range" min="4" max="10">
+                    
+                    </div>
+
+                    <div class="form__checkbox">
+                        <input type="checkbox" class="form__checkboxx" name="letras" id="letras">
+                        <label for="letras">Con letras</label>
+                        <br>
+                    </div>
+
+                    <div class="form__checkbox">
+                        <input type="checkbox" class="form__checkboxx" name="numeros" id="numeros">
+                        <label for="numeros">Con numeros</label>
+                        <br>
+                    </div>
+
+                    <div class="form__checkbox">
+                        <input type="checkbox" class="form__checkboxx" name="simbolos" id="simbolos">
+                        <label for="simbolos">Con simbolos</label>
+                        <br>
+                    </div>
+
+                    <div class="form__checkbox">
+                        <input type="checkbox" class="form__checkboxx" name="Mayusculas" id="Mayusculas">
+                        <label for="Mayusculas">Con Mayusculas</label>
+                        <br>
+                    </div>
+
+                    <div class="form__placeholderr">
+                        <input type="text" placeholder="Personalizado" class="form__placeholder">
+                        <br>
+                    </div>
+
+                    <div class="form__createe">
+                        <input type="submit" value="Crear" class="form__create">
+                    </div>
+                </form>
+
+        </main>
+    </div>
+</body>
+</html>

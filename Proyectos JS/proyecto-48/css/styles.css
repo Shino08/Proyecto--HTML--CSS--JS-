@@ -1,0 +1,168 @@
+html{
+    font-size: 10px;
+}
+
+body{
+    font-family: 'Courier New', Courier, monospace;
+    background-color: rgb(126, 156, 165);
+}
+
+.container{
+    width: 100%;
+    min-height: 100%;
+    position: absolute;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 0 auto;
+}
+
+.container__main{
+    min-width: 475px;
+}
+
+.title{
+    color: white;
+    text-align: center;
+   opacity: 0.7;
+    font-weight: 600;
+    font-size: 2rem;
+    margin-bottom: 1rem;
+}
+
+.container__users{
+    background-color: white;
+    padding: 2rem;
+    margin-bottom: 1.5rem;
+    display: flex;
+    align-items: center;
+    flex-direction: row;
+    justify-content: space-between;
+}
+
+.container__user{
+    font-size: 2.5rem;
+    color: black;
+    font-weight: 600;
+}
+
+.generate__icon{
+    font-size: 2.1rem;
+    color: blue;
+    margin: 1rem;
+    cursor: pointer;
+}
+
+.form{
+    width: 100%;
+    padding: 2rem;
+    background-color: white;
+}
+
+.form__checkbox{
+    width: 100%;
+    display: flex;
+    align-items: center;
+    flex-direction: row;
+    margin-bottom: 2rem;
+    font-size: 1.5rem;
+}
+
+.control__slider{
+    display: flex;
+    flex-direction: row;
+    font-size: 2.5rem;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 1rem;
+}
+
+.form__span{
+    color: black;
+    font-weight: 600;
+    font-size: 1.7rem;
+    opacity: 0.8;
+}
+
+.form__number{
+    font-weight: 600;
+    font-size: 2.5rem;
+   color: blue;
+   opacity: 0.8;
+}
+
+.form__range{
+    -webkit-appearance: none;
+    -moz-appearance: none;
+    appearance: none;
+    width: 100%;
+    margin-bottom: 3rem;
+    background: black;
+    border-radius: 0.2rem;
+    height: 0.8rem;
+}
+
+.form__range::-webkit-slider-thumb{
+    -webkit-appearance: none;
+    -moz-appearance: none;
+    appearance: none;
+    width: 2.5rem;
+    height: 2.5rem;
+    background: black;
+    cursor: pointer;
+    border-radius: 100px;
+}
+
+.form__checkboxx{
+    -webkit-appearance: none;
+    -moz-appearance: none;
+    appearance: none;
+
+    margin-right: 1.5rem;
+    border: 2px solid black;
+    padding: 0.8rem;
+    cursor: pointer;
+}
+
+.form__checkboxx:checked{
+    background-image: url("../util/check.svg");
+    background-size: contain;
+}
+
+.form__placeholder{
+    width: 80%;
+    padding: 2rem;
+    background-color: black;
+    margin-top: 0.5rem;
+    border: none;
+    outline: none;
+    font-weight: 600;
+    color: white;
+    text-transform: capitalize;
+}
+
+.form__placeholderr{
+    display: flex;
+    justify-content: center;
+    margin-bottom: 2rem;
+}
+
+.form__create{
+    width: 80%;
+    padding: 2rem;
+    outline: none;
+    border: none;
+    height: 5rem;
+    margin-bottom: 2rem;
+    background-color: blue;
+    color: white;
+    cursor: pointer;
+    margin-top: 0.5rem;
+    font-weight: bold;
+    text-transform: uppercase;
+    transition: all 300ms linear;
+}
+
+.form__create:hover{
+    background-color: lightseagreen;
+}

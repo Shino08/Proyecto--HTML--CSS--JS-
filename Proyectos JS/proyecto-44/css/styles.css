@@ -1,0 +1,71 @@
+html{
+    font-size: 10px;
+
+}
+
+body{
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 1.6rem;
+}
+
+.container{
+    width: 100%;
+    min-height: 100%;
+    position: absolute;
+    padding: 5rem 10rem;
+}
+
+.container__main{
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: 2rem 0;
+}
+
+.main__img{
+    flex-basis: 24%;
+    height: 38rem;
+    overflow: hidden;
+    cursor: pointer;
+    transition: all 300ms linear;
+}
+
+.main__img:hover{
+    transform: scale(1.1);
+}
+
+.select{
+    position: fixed;
+    z-index: 2;
+    width: 100%;
+    height: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    backdrop-filter: blur(1rem);
+    opacity: 0;
+    visibility: hidden;
+    transform: scale(0);
+    transition: all 300ms ease;
+}
+
+.select__show{
+    opacity: 1;
+    visibility: visible;
+    transform: scale(1);
+}
+
+.selection__img{
+    width: 55rem;
+    height: 70rem;
+    overflow: hidden;
+}
+
+.selection__close{
+    position: absolute;
+    top: 3rem;
+    right: 3rem;
+    cursor: pointer;
+    font-size: 4rem;
+}

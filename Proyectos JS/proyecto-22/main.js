@@ -1,0 +1,18 @@
+window.addEventListener("DOMContentLoaded", () => {
+
+    let input = document.querySelector(".form__input");
+    let text = document.querySelector(".container__text");
+
+    input.addEventListener("keyup", (e) => {
+
+        let search = input.value;
+
+        if (search.trim() != "" && e.code == "Enter") {
+            let regExp = new RegExp(search, "gi");
+
+            text.innerHTML = text.textContent.replace(regExp, "<span class='text__search'>$&</span>");
+        }
+    })
+
+
+})

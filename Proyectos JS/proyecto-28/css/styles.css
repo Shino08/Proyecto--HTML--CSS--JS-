@@ -1,0 +1,70 @@
+html{
+    font-size: 10px;
+}
+
+body{
+    font-size: 1.6rem;
+    font-family: Arial, Helvetica, sans-serif;
+    height: 100%;
+    overflow: hidden;
+}
+
+.container{
+    width: 100%;
+    height: 100%;
+}
+
+.container__img{
+    width: 100%;
+    min-height: 100%;
+    position: absolute;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.main__background{
+    content: "";
+    width: calc(100% + 4rem);
+    height: calc(100% + 4rem);
+    position: absolute;
+    z-index: -1;
+    filter: blur(30px);
+    background-image: url(../img/fondo.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+}
+
+.load__number{
+    font-size: 7rem;
+    font-weight: bold;
+    color: white;
+    text-align: center;
+}
+
+.load__btn{
+    padding: 1rem;
+    border: none;
+    outline: none;
+    width: 100%;
+    border-radius: 1rem;
+    background-color: burlywood;
+    color: white;
+    cursor: pointer;
+    transition: all 300ms ease;
+}
+
+.load__btn:hover{
+    background-color: black;
+    color: wheat;
+}
+
+.load__complete{
+   display: none;
+   color: black;
+   font-weight: bold;
+   font-size: 3.5rem; 
+   text-shadow: 0 0 1rem white;
+}

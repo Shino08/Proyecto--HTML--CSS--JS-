@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Proyecto 23</title>
+</head>
+<body>
+    <div>
+        <h1>Formulario</h1>
+        <form action="">
+            <label for="buscar">Buscar: </label>
+            <input type="search" name="buscar" id="buscar">
+            <br>
+            <label for="telefono">Telefono: </label>
+            <input type="tel" id="telefono">
+            <br>
+            <label for="hora">Hora: </label>
+            <input type="time" id="hora">
+            <br>
+            <label for="web">Web: </label>
+            <input type="url" id="web">
+            <br>
+            <label for="progreso">Progreso: </label>
+            <progress max="100" value="22"></progress>
+
+            <br>
+
+            <label for="carros">Lista de carros: </label>
+            <input list="carros" name="carros">
+
+            <datalist id="carros">
+                <option value="audi">Audi</option>
+                <option value="Chevrolet"></option>
+                <option value="Fiat"></option>
+            </datalist>
+
+            <input type="submit" value="Enviar">
+            <input type="reset" value="Limpiar">
+        </form>
+    </div>
+</body>
+</html>

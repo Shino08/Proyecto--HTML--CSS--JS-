@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <style>
+        *{
+            margin: 0;
+            padding: 0;
+        }
+
+        @keyframes botar {
+            0%{
+                transform: translateY(-100%);
+            }
+
+            50%{
+                transform: translateY(-0%);                
+            }
+
+            100% {
+                transform: translateY(-100%);
+
+            }
+        }
+
+        .menu{
+            transform: translateY(-100%);
+            animation-name: botar;
+            animation-duration: 3s;
+            animation-iteration-count: infinite;
+        }
+
+        .lista li{
+            font-family: 'Courier New', Courier, monospace;
+            font-size: 20px;
+            font-weight: bold;
+            padding: 15px;
+        }
+
+    </style>
+    <title>CSS #1</title>
+</head>
+<body>
+    <nav class="menu">
+        <ul class="lista">
+            <li>HOME</li>
+            <li>INICIO</li>
+            <li>MENU</li>
+            <li>SALIR</li>
+        </ul>
+    </nav>
+</body>
+</html>

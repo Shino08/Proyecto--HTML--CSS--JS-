@@ -1,0 +1,98 @@
+html{
+    font-size: 10px;
+}
+
+body{
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-size: 1.5rem;
+
+}
+
+.container{
+    width: 100%;
+    min-height: 100%;
+    position: absolute;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: royalblue;
+}
+
+.principal__container{
+    min-width: 40rem;
+    border: 2rem;
+    background-color: aliceblue;
+    box-shadow: 0px 0px 15px blue;
+    border-radius: 2rem;
+}
+
+.user__principal{
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background-color: blue;
+    padding-bottom: 2rem;
+    border-radius: 15px 15px 0 0;
+}
+
+.img{
+    width: 13rem;
+    height: 13rem;
+    background-color: aliceblue;
+    padding: 1rem;
+    margin-top: 5rem;
+    margin-bottom: 2rem;
+    border-radius: 10rem;
+}
+
+.span{
+    text-align: center;
+    margin-bottom: 0.3rem;
+}
+
+.user__span{
+    color: white;
+    font-weight: 400;
+    margin-right: 0.5rem;
+    cursor: pointer;
+}
+
+.user__nick,
+.user__city{
+    color: wheat;
+    font-weight: 300;
+    opacity: 0.5;
+}
+
+.container__follows{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    gap: 1.5rem;
+    padding: 3rem 4rem;
+    text-align: center;
+
+}
+
+.follows__follow{
+    border: 0.2rem solid transparent;
+    border-radius: 1rem;
+    padding: 0.5rem;
+    cursor: pointer;
+    transition: all 300ms ease-in-out;
+    width: 33.3%;
+}
+
+.follows__follow:hover{
+    border: 2px solid white;
+}
+
+.follow__number{
+    color: black;
+}
+
+.follow__subtitle{
+    opacity: 0.5;
+    font-size: 1.5rem;
+}

@@ -1,0 +1,119 @@
+html{
+    font-size: 10px;
+}
+
+body{
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 1.6rem;
+}
+
+.container{
+    position: absolute;
+    width: 100%;
+    min-height: 100%;
+    background-color: blanchedalmond;
+    padding: 3rem;
+}
+
+.container__main{
+    width: 100%;
+
+}
+
+.main__container-btn{
+    width: 100%;
+    display: flex;
+    justify-content: center;
+}
+
+.main__add{
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    border: none;
+    outline: none;
+    border-radius: 1rem;
+    background-color: brown;
+    padding: 1rem;
+    color: white;
+    cursor: pointer;
+    transition: all 300ms linear;
+}
+
+.main__add:hover{
+    background-color: red;
+}
+
+.btn__ico{
+    font-size: 1.4rem;
+
+}
+
+.btn__text{
+    font-weight: 500;
+}
+
+.main__notes{
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    gap: 2rem;
+    margin-top: 4rem;
+}
+
+.notes__note{
+    width: calc(25% - 2rem);
+    opacity: 0;
+    transform: scale(0);
+    transition: all 300ms linear;
+}
+
+.note--visible{
+    opacity: 1;
+    transform: scale(1);
+}
+.note--visible-no{
+    opacity: 1;
+    transform: scale(1);
+    transition: none;
+}
+
+.note__header{
+    background-color: brown;
+    border-radius: 5px 5px 0 0;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1rem 2rem;
+    color: white;
+
+}
+
+.header__input{
+    background-color: transparent;
+    border: none;
+    outline: none;
+    font-size: 1.4rem;
+    font-weight: 600;
+    color: white;
+}
+
+.note__ico{
+    cursor: pointer;
+}
+
+.note__body{
+    width: 100%;
+    height: 40rem;
+    border-radius: 0 0 5px 5px;
+    border: none;
+    outline: none;
+    resize: none;
+    padding: 2rem;
+    font-weight: 500;
+    background-color: #ccc;
+    text-align: left;
+}
+
+
+

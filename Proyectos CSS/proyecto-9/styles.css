@@ -1,0 +1,13 @@
+h1{
+    font-family: "Roboto";
+    font-weight: 800;
+}
+
+@font-face {
+    font-family: OpenSans;
+    src: url(./opensans/OpenSans-Italic-VariableFont_wdth\,wght.ttf);
+}
+
+h3{
+    font-family: "OpenSans";
+}

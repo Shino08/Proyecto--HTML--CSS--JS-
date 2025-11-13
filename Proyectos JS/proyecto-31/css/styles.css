@@ -1,0 +1,118 @@
+html{
+    font-size: 10px;
+}
+
+body{
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 1.6rem;
+    overflow: hidden;
+}
+
+.container{
+    width: 100%;
+    height: 100%;
+    position: absolute;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.container__main{
+    display: flex;
+    flex-direction: row;
+    height: 40rem;
+}
+
+.main__steps{
+    position: relative;
+    margin-right: 4rem;
+
+}
+
+.steps__progress,
+.steps__bar{
+    width: 0.5rem;
+    transition: all 300ms ease-in-out;
+    position: absolute;
+    left: 50%;
+    right: 50%;
+    transform: translateX(-50%);
+}
+
+.steps__progress{
+    height: 100%;
+    background-color: gray;
+}
+
+.steps__bar{
+    height: 0%;
+    background-color: aqua;
+}
+
+.steps__circles{
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    height: 100%;
+}
+
+.steps__step{
+    background-color: white;
+    border-radius: 5rem;
+    border: 3px solid gray;
+    width: 3rem;
+    height: 3rem;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 1.4rem;
+    font-weight: 600;
+    color: #ccc;
+    transition: all 300ms linear;
+}
+
+.steps__step > .fa-solid{
+    opacity: 0;
+    transition: all 300ms linear;
+}
+
+.active{
+    border: 3px solid aqua;
+}
+
+.active > .fa-solid{
+    opacity: 1;
+}
+
+.main__btn{
+    display: flex;
+    align-items: flex-end;
+    gap: 1.5rem;
+}
+
+.btn__prev,
+.btn__next{
+
+    height: 4rem;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    border: none;
+    outline: none;
+    background-color: green;
+    color: white;
+    padding: 1rem;
+    border-radius: 2rem;
+    font-size: 1.4rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 300ms linear;
+}
+
+.disable{
+    background-color: gray;
+    cursor: not-allowed;
+}

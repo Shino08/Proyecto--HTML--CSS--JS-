@@ -1,0 +1,21 @@
+body{
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    background-color: white;
+}
+
+.section__article{
+    width: 250px;
+    height: 250px;
+    margin: 20px;
+    padding: 20px;
+    background-color: lightblue;
+
+    float: left;
+    text-align: center;
+}
+
+.fix{
+    float: none;
+    clear: both;
+}
+

@@ -1,0 +1,23 @@
+body{
+    background-color: aliceblue;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+}
+
+#main__title{
+    background-color: gray;
+    font-size: 34px;
+    padding: 17px;
+    color: white;
+}
+
+.main__article{
+    border: 1px solid black;
+    padding: 10px;
+    margin-top: 30px;
+}
+
+.sub{
+    font-weight: 900;
+    text-align: center;
+}
+

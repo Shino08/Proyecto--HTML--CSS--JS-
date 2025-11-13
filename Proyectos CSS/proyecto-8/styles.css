@@ -1,0 +1,191 @@
+body{
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    font-size: 1.6rem;
+}
+
+.container{
+    background-color: gray;
+    width: 100%;
+    height: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    
+}
+
+.main__container{
+    min-width: 90rem;
+}
+
+.title__main{
+    font-size: 2.5rem;
+    color: red;
+    text-align: center;
+    margin-bottom: 2rem;
+}
+
+.main__section{
+    width: 100%;
+    display: flex;
+    flex-direction: row;
+
+}
+
+.plans__main{
+    flex-basis: 33%;
+    background-color: white;
+    padding: 4rem;
+    text-align: center;
+    margin-right: 1.5rem;
+    border-radius: 1.5rem 0 0 1.5rem;
+}
+
+.plan__main{
+    flex-basis: 33%;
+    background-color: white;
+    padding: 4rem;
+    text-align: center;
+    margin-right: 1.5rem;
+    border-radius: 0 1.5rem 1.5rem 0;
+}
+
+.plans__estandar{
+    transform: scale(1.1);
+    background-color: rosybrown;
+    border-radius: 2rem;
+    text-align: center;
+    flex-basis: 33%;
+    padding: 4rem;
+    margin-right: 1.5rem;
+}
+
+.plans__estandar .plan__estandar,
+.plans__estandar .plan__number,
+.plans__estandar .plan__details{
+    color: white;
+}
+
+.plans__estandar .plan__number{
+    padding-bottom: 2rem;
+}
+
+.plans__estandar .plan__details{
+    border-color: rgb(255, 166, 0);
+    border-bottom: 1px solid white;
+    border-top: 1px solid white;
+    padding: 1rem 0;
+}
+
+.plans__estandar .plan__btn{
+    color: rosybrown;
+    background-color: white;
+    border: 1px solid transparent;
+}
+
+.plans__estandar .plan__btn:hover{
+    color: white;
+    background-color: transparent;
+    border: 1px solid rgb(220, 163, 163);
+    transition: all 300ms linear;
+}
+
+.plan__basic{
+    color: gray;
+    font-size: 1.5rem;
+    font-weight: 600;
+}
+
+.plan__costo{
+    color: gray;
+    font-size: 3rem;
+    margin-bottom: 2rem;
+}
+
+.plan__cost{
+    font-size: 1.3rem;
+    font-weight: 600;
+    color: gray;
+    padding: 1rem 0;
+
+    border-top: 1px solid #9e9e9e;
+}
+
+.plan__btn{
+    width: 100%;
+    margin-top: 3rem;
+    border: none;
+    outline: none;
+    cursor: pointer;
+    background-color: rosybrown;
+    color: white;
+    border-radius: 1rem;
+    border: 1px solid transparent;
+}
+
+.plan__btn:hover{
+    border: 1px solid rosybrown;
+    background-color: transparent;
+    color: rosybrown;
+    transition: all 300ms ease-in-out;
+
+}
+
+.main__form{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 1rem;
+    margin-top: 5rem;
+}
+
+.title__form{
+    font-weight: 600;
+    font-size: 1.4rem;
+    color: black;
+
+}
+
+.switch__form{
+    display: inline-block;
+    height: 2.8rem;
+    width: 5rem;
+    position: relative;
+}
+
+.checkbox__form{
+    display: none;
+}
+
+.form__container{
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    top: 0;
+    right: 0;
+    background-color: rosybrown;
+    cursor: pointer;
+    transition: all 300ms ease;
+    border-radius: 100px;
+}
+
+.form__container::before{
+    content: "";
+    width: 2rem;
+    height: 2rem;
+    position: absolute;
+    top: 0.4rem;
+    left: 0.4rem;
+    background-color: white;
+    border-radius: 100px;
+    transition: all 300ms ease;
+}
+
+.checkbox__form:checked + .form__container{
+    background-color: rosybrown;
+    
+}
+
+.checkbox__form:checked + .form__container::before{
+    transform: translate(30px);
+
+}

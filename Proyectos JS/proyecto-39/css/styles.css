@@ -1,0 +1,80 @@
+html{
+    font-size: 10px;
+}
+
+body{
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 1.6rem;
+    background-color: blanchedalmond;
+}
+
+.container{
+    width: 100%;
+}
+
+.container__nav{
+    width: 100%;
+    background-color: royalblue;
+    padding: 2rem;
+    transition: all 300ms linear;
+}
+
+.nav__list{
+    display: flex;
+    justify-content: center;
+    gap: 4rem;
+}
+
+.nav__link{
+    color: white;
+    font-weight: 600;
+    font-size: 2rem;
+    transition: all 300ms ease-in-out;
+}
+
+.nav__link:hover{
+    color: black;
+}
+
+.container__main{
+    max-width: 128rem;
+    margin: 3rem auto;
+    display: flex;
+    flex-direction: column;
+    gap: 3rem;
+}
+
+.article__title{
+    margin-top: 1rem;
+    color: black;
+    font-weight: 900;
+    text-align: justify;
+    margin-left: 2rem;
+}
+
+.article__body{
+    margin-top: 1rem;
+    color: rgb(61, 60, 60);
+    font-weight: 500;
+    text-align: justify;
+    margin-left: 0.5rem;
+}
+
+@keyframes toDown {
+    0%{
+        transform: translateY(-100%);
+    }
+
+    100%{
+        transform: translateY(0%);
+    }
+}
+
+.container__nav--fixed{
+    position: fixed;
+    top: 0;
+    background-color: blue;
+    animation-name: toDown;
+    animation-duration: 1.25s;
+    animation-fill-mode: both;
+}

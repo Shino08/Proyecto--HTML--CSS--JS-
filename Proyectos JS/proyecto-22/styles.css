@@ -1,0 +1,46 @@
+html{
+    font-size: 10px;
+}
+
+body{
+    font-family: 'Courier New', Courier, monospace;
+    font-size: 16px;
+}
+
+.container{
+    width: 100%;
+    min-height: 100%;
+    position: absolute;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.container__main{
+    width: 50rem;
+    
+}
+
+.form__input{
+    display: block;
+    width: 100%;
+    padding: 1.5rem;
+    border-radius: 1rem;
+    border: 2px solid gray;
+    outline: none;
+    margin-bottom: 2rem;
+}
+
+.container__text{
+    text-align: center;
+    line-height: 2rem;
+}
+
+.text__search{
+    background-color: gray;
+    border-radius: 0.5rem;
+    padding: 0.4rem;
+}
+

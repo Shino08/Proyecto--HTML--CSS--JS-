@@ -1,0 +1,98 @@
+html{
+    font-size: 10px;
+}
+
+body{
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    background-color: white;
+}
+
+.container{
+    width: 100%;
+    min-height: 100%;
+    display: flex;
+    position: absolute;
+    justify-content: center;
+    flex-direction: row;
+    align-items: center;
+    
+}
+
+.container__main{
+    width: 50rem;
+    display: flex;
+    flex-direction: row;
+    gap: 5rem;
+}
+
+.up__video{
+    position: relative;
+    width: 22rem;
+    height: 7rem;
+    border: 3px solid royalblue;
+    border-radius: 2rem;
+    overflow: hidden;
+    font-weight: 600;
+    color: royalblue;
+    background-color: white;
+    outline: none;
+    font-size: 1.5rem;
+    cursor: pointer;
+}
+
+.aura__btn{
+    background-color: royalblue;
+    border-radius: 4rem;
+    position: absolute;
+    color: white;
+
+    width: 22rem;
+    height: 7rem;
+
+    font-weight: 600;
+    border: none;
+    outline: none;
+    font-size: 1.5rem;
+    cursor: pointer;
+}
+
+/* Efecto 1*/
+
+.up__video::before{
+    content: "Subir video";
+    position: absolute;
+    top: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    height: 100%;
+    background-color: royalblue;
+    font-weight: 600;
+    transform: translateY(7rem);
+    transition: all 300ms ease;
+}
+
+.up__video:hover::before{
+    transform: translateY(0rem);
+    content: "Subir video";
+    color: white;
+}
+
+.aura__btn::before{
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: royalblue;
+    border-radius: 2rem;
+    z-index: -1;
+    transition: all 1s linear;
+}
+
+.aura__btn:hover::before{
+    transform: scaleX(1.3) scaleY(1.5);
+    opacity: 0;
+}

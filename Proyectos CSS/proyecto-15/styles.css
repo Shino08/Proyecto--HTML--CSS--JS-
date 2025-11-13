@@ -1,0 +1,46 @@
+body{
+    background-color: lightblue;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 10px;
+}
+
+.container{
+    display: flex;
+    justify-content: center;
+    flex-direction: row;
+    align-items: center;
+}
+
+.container__main{
+    width: 40rem;
+    height: 40rem;
+    margin: 20px;
+    padding: 20px;
+    background-color: blue;
+    border: 1px solid black;
+    display: flex;
+    text-align: center;
+    justify-content: center;
+    align-items: center;
+}
+
+h1{
+    font-size: 20px;
+}
+
+.container__section{
+    width: 40rem;
+    height: 40rem;
+    margin: 20px;
+    padding: 20px;
+    background-color: rgb(48, 28, 28);
+    border: 1px solid black;
+    display: flex;
+    text-align: center;
+    justify-content: center;
+    align-items: center;
+}
+
+h2{
+    font-size: 20px;
+}

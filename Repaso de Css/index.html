@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="styles.css">
+    <title>CSS</title>
+    <style>
+
+        *{
+            margin: 0px;
+            padding: 0px;
+        }
+
+        body{
+            background-color: pink;
+            font-family: Arial, Helvetica, sans-serif;
+        }
+
+        #container{
+            width: 1000px;
+            margin: 0px auto;
+            border: 1px solid black;
+        }
+
+        header{
+            background: red;
+            height: 100px;
+            width: 100%;
+            margin: 0px;
+            text-align: center;
+            line-height: 100px;
+            color: aliceblue;
+            border-bottom: 3px solid black;
+            border-top: 3px dashed;
+            
+        }
+
+        nav{
+            background: orange;
+            height: 50px;
+            
+        }
+
+        nav ul li{
+            float: left;
+            list-style: none;
+            margin: 10px;
+            line-height: 30px;
+        }
+
+        .clearfix{
+            clear: both;
+        }
+
+        #content{
+            float: left;
+            width: calc(80% - 80px);
+
+            background: orangered;
+            min-height: 500px;
+            padding: 20px;
+        }
+
+        .article{
+            color: azure;
+            margin-top: 15px;
+            margin-bottom: 15px;
+            padding-bottom: 1px;
+            font-size: 20px;
+        }
+
+        .article:first-child{
+            padding-top: 10px;
+           /*  border-top: 1px solid wheat; */
+        }
+
+        aside{
+            float: left;
+            width: calc(20% - 20px);
+            background: red;
+            min-height: 500px;
+            padding-left: 10px;
+            padding-right: 50px;
+            padding-top: 10px;
+            padding-bottom: 30px;
+
+        }
+
+        footer{
+            background: black;
+            color: aliceblue;
+            text-align: center;
+            height: 40px;
+            line-height: 50px;
+        }
+
+    </style>
+</head>
+<body>
+    
+
+    <div id="container"><!--Contenedor o caja-->
+
+        <header><!-- cabecera de la pagina -->
+            <h1>CSS whit Shino</h1>
+        </header>
+
+
+        <nav>
+            <ul>
+                <li>
+                    <a href="index.html">Inicio</a>
+                </li>
+                <li>
+                    <a href="index.html">Pagina 1</a>
+                </li>
+                <li>
+                    <a href="index.html">Articulos</a>
+                </li>
+                <li>
+                    <a href="index.html">Blog</a>
+                </li>
+                <li>
+                    <a href="index.html">Contacto</a>
+                </li>
+                
+            </ul>
+        </nav>
+
+        <div class="clearfix"></div>
+        
+        <section id="content">
+            
+            <article class="article">
+
+                <h2>Titulo del articulo</h2>
+
+                <p>Hola</p>
+                
+            </article>
+
+            <article class="article">
+
+                <h2>Titulo del articulo</h2>
+                
+                <p>Hi</p>
+                
+            </article>
+
+            <article class="article">
+
+                <h2>Titulo del articulo</h2>
+                
+                <p>Konichiwa</p>
+                
+            </article>
+
+            <article class="article">
+
+                <h2>Titulo del articulo</h2>
+                
+                <p>Ola</p>
+                
+            </article>
+            
+        </section>
+
+
+        <aside>
+            <h2>Barra lateral</h2>
+
+            <form action="">
+                <input type="text">
+                <input type="submit" value="Buscar">
+            </form>
+
+        </aside>
+
+                <div class="clearfix"></div>
+
+        <footer>
+            Shino &copy; 2025-2M100PRE
+        </footer>
+
+    </div>
+
+</body>
+</html>

@@ -1,0 +1,75 @@
+html{
+    font-size: 10px;
+}
+
+body{
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 1.6rem;
+}
+
+.container{
+    width: 100%;
+    height: 100%;
+    position: absolute;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background-color: gray;
+}
+
+.container__main{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+}
+
+.main__title{
+    font-weight: 900;
+    font-size: 3rem;
+    text-align: center;
+    margin-bottom: 2rem;
+}
+
+.main__card{
+    width: 40rem;
+    background-color: white;
+    border-radius: 1rem;
+    padding: 2rem;
+}
+
+.card__container{
+    margin-bottom: 2rem;
+}
+
+.card__img{
+    width: 100%;
+    border-radius: 1rem;
+}
+
+.card__price{
+    text-align: center;
+    font-size: 2rem;
+    color: blueviolet;
+    font-weight: 800;
+}
+
+.card__btn{
+    display: inline-block;
+    width: 100%;
+    border: none;
+    background-color: rgb(89, 17, 157);
+    border-radius: 1rem;
+    color: white;
+    text-align: center;
+    cursor: pointer;
+    transition: all 300ms linear;
+    padding: 1rem;
+    font-weight: 800;
+    margin-top: 2rem;
+}
+
+.card__btn:hover{
+    background-color: blueviolet;
+}

@@ -1,0 +1,71 @@
+html{
+    font-size: 10px;
+}
+
+body{
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-size: 1.6rem;
+    background-color: gray;
+}
+
+.layout{
+    width: 100%;
+    min-height: 100%;
+    position: absolute;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.layout__main{
+    width: 40rem;
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+}
+
+.layout__container-crono{
+    margin-bottom: 2rem;
+}
+
+.layout__crono{
+    width: 25rem;
+    font-size: 7rem;
+    font-weight: bold;
+}
+
+.layout__btns{
+    width: 50%;
+    display: flex;
+    justify-content: center;
+    gap: 2rem;
+}
+
+.layout__start,
+.layout__stop{
+    width: 100%;
+    border: none;
+    background-color: red;
+    color: white;
+    padding: 1rem;
+    border-radius: 1rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 300ms ease-in-out;
+}
+
+.layout__stop{
+    border: 1px solid black;
+    background-color: gray;
+    color: black;
+}
+
+.layout__start:hover{
+    background-color: yellow;
+
+}
+.layout__stop:hover{
+    background-color: white;
+
+}

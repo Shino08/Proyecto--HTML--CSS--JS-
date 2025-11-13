@@ -1,0 +1,141 @@
+html{
+    font-size: 10px;
+}
+
+body{
+    background-color: rosybrown;
+    font-size: 1.6rem;
+}
+
+.container{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    width: 100%;
+    min-height: 100%;
+}
+
+.main{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    width: 100%;
+    height: 100%;
+}
+
+.container__header{
+    background-color: royalblue;
+    color: white;
+    width: 40%;
+    margin-top: 4rem;
+    text-align: justify;
+    padding: 2rem;
+    border-radius: 2rem;
+    margin-bottom: 4rem;
+}
+
+.header__title{
+    font-size: 2rem;
+    font-family: 'Courier New', Courier, monospace;
+    font-weight: 500;
+    
+}
+
+.header__edad{
+    color: white;
+    font-size: 3rem;
+    font-weight: 900;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+
+}
+
+.container__main{
+    background-color: white;
+    width: 40%;
+    border-radius: 2rem;
+    
+    padding: 3rem;
+}
+
+.title__main{
+    font-size: 3rem;
+    margin-bottom: 5rem;
+    font-weight: 900;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+
+.container__range{
+    display: flex;
+    flex-direction: row;
+    gap: 2rem;
+    align-items: flex-end;
+}
+
+.main__range{
+    width: calc(14% - 0.5rem);
+    height: 9rem;
+    background-color: royalblue;
+    border-radius: 1rem;
+}
+
+.main__range--1{
+    height: 9rem;
+    background-color: blue;
+}
+
+.main__range--2{
+    height: 6rem;
+}
+.main__range--3{
+    height: 3rem;
+}
+.main__range--4{
+    height: 1rem;
+}
+.main__range--5{
+    height: 7rem;
+}
+.main__range--6{
+    height: 3rem;
+}
+.main__range--7{
+    height: 2rem;
+}
+
+.range__item{
+    display: flex;
+    justify-content: center;
+    flex-direction: row;
+    align-items: center;
+    gap: 4.7rem;
+    padding: 1rem;
+
+}
+
+.item{
+    color: gray;
+}
+
+.main__section{
+    border: 1px solid gray;
+    border-radius: 2rem;
+
+
+    text-align: justify;
+}
+
+.section__title{
+    padding: 2rem;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    font-size: 3rem;
+    color: gray;
+}
+
+.section__number{
+    font-size: 5rem;
+    font-weight: 900;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    padding: 2rem;
+}

@@ -1,0 +1,198 @@
+html{
+    font-size: 10px;
+}
+
+body{
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 1.5rem;
+}
+
+.container{
+    max-width: 62rem;
+    margin: 0 auto;
+    margin-top: 3rem;
+}
+
+.encabezado{
+    display: flex;
+    flex-direction: column;
+    gap: 4rem;
+    margin-bottom: 5rem;
+}
+
+.encabezado__top{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.encabezado__top > .fa-solid{
+    font-size: 3.6rem;
+    color: royalblue;
+}
+
+.traductor{
+    color: royalblue;
+    font-size: 2.8rem;
+}
+
+.encabezado__bottom{
+    width: 100%;
+
+}
+
+.form__encabezado{
+    width: 100%;
+    display: flex;
+    flex-direction: row;
+    gap: 4rem;
+}
+
+.form__formulario{
+    flex-basis: 75%;
+    border-radius: 1rem;
+
+    display: flex;
+    flex-direction: row;
+    background-color:  rgb(211, 211, 211);
+}
+
+.form__input{
+    width: 95%;
+    background-color: rgb(211, 211, 211);
+    color: black;
+    padding: 1rem;
+    border-radius: 1rem;
+    border: none;
+    outline: none;
+    text-align: center;
+}
+
+.form__formulario > .fa-solid{
+    width: 5%;
+    cursor: pointer;
+    transition: all 300ms linear;
+    margin-top: 1.5rem;
+    margin-right: 0.5rem;
+}
+
+.form__formulario > .fa-solid:hover{
+    color: royalblue;
+}
+
+.form__input::placeholder{
+    color: black;
+}
+
+.select__form{
+    width: 25%;
+    background-color:  rgb(211, 211, 211);
+    padding: 1.5rem;
+    border-radius: 1rem;
+    border: none;
+    outline: none;
+    font-weight: bold;
+    color: black;
+}
+
+.principal{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 4rem;
+}
+
+.title__traduccion{
+    color: black;
+    font-size: 5rem;
+    font-weight: 900;
+}
+
+.title__btn{
+    display: flex;
+    background-color: royalblue;
+    width: 7rem;
+    height: 7rem;
+    border-radius: 10rem;
+    text-decoration: none;
+    transition: all 300ms ease-in-out;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.title__btn .fa-solid{
+    color: white;
+    font-size: 2rem;
+
+}
+.title__btn:hover{
+    background-color: blue;
+
+}
+
+.tittle__definitions{
+    overflow: hidden;
+    text-align: center;
+    font-size: 2rem;
+    margin-bottom: 2rem;
+    color: black;
+}
+/* 
+.tittle__definitions::before,
+.tittle__definitions::after{
+    content: "";
+    background-color: black;
+    display: inline-block;
+    height: 1rem;
+    position: relative;
+    vertical-align: middle;
+    width: 50%;
+}*/
+
+ .list__definitions{
+    width: 100%;
+    padding: 2.2rem;
+    list-style: disc;
+ }
+
+ .list__item{
+    padding: 2rem 0.5rem;
+ }
+ .list__item::marker{
+    color: blue;
+ }
+ .list__item b{
+    color: blue;
+ }
+
+ .article__sinonimos{
+    margin-bottom: 2rem;
+ }
+
+ .article__h4{
+    display: inline-block;
+
+    color: gray;
+    font-weight: bold;
+    margin-right: 1rem;
+ }
+
+ .article__span{
+    display: inline-block;
+    color: royalblue;
+    font-weight: bold;
+ }
+
+ .autor{
+    border-top: 1px solid black;
+    text-align: center;
+    padding: 1.5rem 0;
+ }
+
+ .derechos{
+    font-size: 1.5rem;
+    color: gray;
+
+ }
